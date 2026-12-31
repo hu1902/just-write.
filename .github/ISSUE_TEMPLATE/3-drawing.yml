@@ -1,0 +1,10 @@
+name: I’d like to draw for it
+description: Rooms, furniture, pets, or anything else
+body:
+- type: textarea
+  id: hello
+  attributes:
+    label: Say hello
+    description: Where can I see what you draw? You’ll be credited in the program.
+  validations:
+    required: true

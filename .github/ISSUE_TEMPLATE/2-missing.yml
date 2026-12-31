@@ -1,0 +1,11 @@
+name: Something is missing
+description: What would make it better for your writing?
+body:
+- type: textarea
+  id: what
+  attributes:
+    label: What do you miss?
+    description: Tell me what you’re trying to do. That helps more than the name of
+      a feature.
+  validations:
+    required: true

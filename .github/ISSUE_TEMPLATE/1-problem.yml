@@ -1,0 +1,20 @@
+name: Something doesn’t work
+description: A mistake, a crash, or something that looks wrong
+body:
+- type: textarea
+  id: what
+  attributes:
+    label: What happened?
+    description: Please don’t paste text from your book. Everyone can read this page.
+  validations:
+    required: true
+- type: textarea
+  id: before
+  attributes:
+    label: What did you do just before?
+- type: input
+  id: version
+  attributes:
+    label: Version
+    description: It’s in Settings, under About.
+    placeholder: 1.1.0
